@@ -1,0 +1,14 @@
+# Node / React
+node_modules/
+build/
+.env
+
+# Spring Boot / Java
+target/
+*.log
+*.class
+.idea/
+.vscode/
+
+# OS
+.DS_Store
